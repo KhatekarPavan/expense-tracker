@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background: #f4f4f8;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.app {
+  background: #fff;
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin: 16px 0;
+}
+
+.card {
+  background: #f9fafb;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.form-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+input, select, button {
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+#add-btn {
+  width: 100%;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+#transaction-list {
+  list-style: none;
+  margin-top: 12px;
+}
+
+.transaction-item {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #eee;
+  padding: 6px 0;
+}
+
+.transaction-amount.income {
+  color: green;
+}
+
+.transaction-amount.expense {
+  color: red;
+}
+
+body.dark {
+  background: #020617;
+  color: white;
+}
+
+body.dark .app {
+  background: #020617;
+}
+
+body.dark .card {
+  background: #0f172a;
+}

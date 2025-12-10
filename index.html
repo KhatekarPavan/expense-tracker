@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Smart Expense Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Smart Expense Tracker</h1>
+      <button id="theme-toggle">🌙 Dark</button>
+    </header>
+
+    <section class="summary">
+      <div class="card">
+        <span>Total Balance</span>
+        <h2 id="balance">₹0</h2>
+      </div>
+      <div class="card">
+        <span>Total Income</span>
+        <h3 id="total-income">₹0</h3>
+      </div>
+      <div class="card">
+        <span>Total Expense</span>
+        <h3 id="total-expense">₹0</h3>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <h2>Add Transaction</h2>
+      <div class="form-row">
+        <input id="title" type="text" placeholder="Title e.g. Salary, Food..." />
+        <input id="amount" type="number" placeholder="Amount" />
+      </div>
+      <div class="form-row">
+        <select id="type">
+          <option value="income">Income</option>
+          <option value="expense">Expense</option>
+        </select>
+        <select id="category">
+          <option value="general">General</option>
+          <option value="food">Food</option>
+          <option value="travel">Travel</option>
+          <option value="bills">Bills</option>
+          <option value="other">Other</option>
+        </select>
+        <input id="date" type="date" />
+      </div>
+      <button id="add-btn">Add Transaction</button>
+    </section>
+
+    <section class="filter-section">
+      <h2>Transactions</h2>
+      <div class="form-row">
+        <select id="filter-category">
+          <option value="all">All Categories</option>
+          <option value="income">Income only</option>
+          <option value="expense">Expense only</option>
+          <option value="food">Food</option>
+          <option value="travel">Travel</option>
+          <option value="bills">Bills</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="list-section">
+      <ul id="transaction-list"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
